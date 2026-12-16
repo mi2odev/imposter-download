@@ -12,9 +12,10 @@
 
 <br /><br />
 
-<img src="screenshots/1-home.png" width="31%" alt="Home" />&nbsp;
-<img src="screenshots/2-setup.png" width="31%" alt="Game setup" />&nbsp;
-<img src="screenshots/3-role.png" width="31%" alt="Secret role" />
+<img src="screenshots/1-home.png" width="23%" alt="Home" />&nbsp;
+<img src="screenshots/2-secret-word.png" width="23%" alt="Secret word" />&nbsp;
+<img src="screenshots/3-imposter.png" width="23%" alt="Imposter card" />&nbsp;
+<img src="screenshots/4-reveal.png" width="23%" alt="Round reveal" />
 
 
 </div>
