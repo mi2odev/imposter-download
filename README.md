@@ -10,6 +10,13 @@
 
 <sub>Free · No ads · No account · Works offline · 3 to 10 players</sub>
 
+<br /><br />
+
+<img src="screenshots/1-home.png" width="31%" alt="Home" />&nbsp;
+<img src="screenshots/2-setup.png" width="31%" alt="Game setup" />&nbsp;
+<img src="screenshots/3-role.png" width="31%" alt="Secret role" />
+
+
 </div>
 
 ---
